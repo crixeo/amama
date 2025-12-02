@@ -1,0 +1,10 @@
+{
+  "buildCommand": "npm install && npm run build",
+  "outputDirectory": "dist/public",
+  "framework": null,
+  "rewrites": [
+    { "source": "/api/trpc/:path*", "destination": "/api/trpc/[...trpc]" },
+    { "source": "/api/george/:path*", "destination": "/api/george/:path*" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
